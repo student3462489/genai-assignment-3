@@ -1,0 +1,6 @@
+#requirements.txt
+streamlit
+langchain==0.1.0
+openai
+chromadb
+tiktoken
